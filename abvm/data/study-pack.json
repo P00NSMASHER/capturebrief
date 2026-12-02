@@ -1,436 +1,576 @@
 {
-  "source": "ABVM Grade 2 sanitized study feed",
-  "syncPolicy": {
-    "intervalHours": 4
+  "source": "ABVM verified public teacher pages (repo+Pages byte parity)",
+  "delivery": "verified",
+  "sourceCapturedAt": "2026-12-02T15:10:18.686Z",
+  "sourceProof": {
+    "source": "P00NSMASHER/abvmschoolstarworld/pages/data/study-pack.json",
+    "gitHubAndPublishedPagesIdentical": true,
+    "upstreamTeacherSourceHash": "teacher-pages-3c156287a9f373a9c173",
+    "teacherPages": [
+      "Home",
+      "Homework",
+      "Reading Work",
+      "Religion",
+      "Tests",
+      "Weekly Spelling List"
+    ]
   },
-  "publicationStatus": "current",
-  "sourceCapturedAt": "2026-11-24T16:15:17.174Z",
   "pack": {
-    "gaps": [],
-    "homework": [
+    "schemaVersion": 2,
+    "weekLabel": "Week of November 30, 2026",
+    "sourceCapturedAt": "2026-12-02T15:10:18.686Z",
+    "sourceSufficient": true,
+    "subjects": [
       {
-        "day": "Daily",
-        "due": "Daily",
-        "subject": "Reading",
-        "task": "Read and complete Reading log"
+        "subject": "Reading / ELA",
+        "topics": [
+          "Story: The Boy Who Cried Wolf",
+          "Story: Wolf! Wolf!",
+          "Sight words: pull, wash, under, food, almost, saw, out, sky, buy. straight",
+          "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)",
+          "Phonics: hard & soft c & g (test Wednesday, Dec. 9)",
+          "Vocabulary: stories, delicious, fond, lessons, feast, snatch, remarkable, believe",
+          "Word structure: prefixe (re-, un-, dis-); suffixes (-less, -ful)"
+        ],
+        "studyNotes": [
+          "Reading comprehension: Predictions; character traits; plot / sequence of events; text & picture clues",
+          "Sequence means putting events in the order they happen; beginning, middle, and end describe story order."
+        ]
+      },
+      {
+        "subject": "Spelling / Handwriting",
+        "topics": [
+          "Friday, Dec. 4 test focus: long i",
+          "Friday, Dec. 11 test focus: long o",
+          "Friday, Dec. 18 test focus: long e",
+          "Friday, Jan. 8 test focus: long u"
+        ],
+        "studyNotes": [
+          "Skill: long i",
+          "Teacher-posted spelling words (page undated): light, hay, sight, steak, mind, cry, tie, begin, high, those, wild, apart, dry, try, lie",
+          "A consonant digraph is two consonant letters that work together to make one sound, as in sh, ch, th, and wh.",
+          "In a digraph, the two letters make one sound. In a blend, you can still hear both consonant sounds.",
+          "Teacher-style mnemonic: “Two letters, one sound.” Box the digraph, tap the box once, and say its sound.",
+          "Teacher-style supplemental practice: these explanations and examples are original ABVM teaching, not a school-provided spelling list or question set.",
+          "Soft c usually sounds like /s/ before e, i, or y, as in cent, city, and cycle.",
+          "Soft g often sounds like /j/ before e, i, or y, as in gem, giant, and gym.",
+          "Long o sounds like the letter name in go, home, and boat. These are original examples, not an official spelling list.",
+          "If a teacher test label also says “short” without naming the vowel, do not guess which short-vowel pattern is included."
+        ]
+      },
+      {
+        "subject": "Religion",
+        "topics": [
+          "Unit 2: Jesus Call Us to Give Ourselves in Love",
+          "Chapter 5: Jesus Shows Us How to Lovev God our Father",
+          "God gave us the 10 Commandments to follow so we can love God and others",
+          "The 1st Great Commandment: You shall love the Lord your God with all your heart, with all your soul, with all your mind, and with all your strength.\"",
+          "Prayer: God is always with us. There are many ways to pray: traditional, talking to God, songs, Mass, Bible, Psalms",
+          "Story of Moses and the Burning Bush",
+          "Commandments 1-3",
+          "1: Pray/Put God first",
+          "Say God's name with love",
+          "Go to Mass"
+        ],
+        "studyNotes": []
+      },
+      {
+        "subject": "Math",
+        "topics": [
+          "Math chapter 4"
+        ],
+        "studyNotes": [
+          "The Tests page lists Math chapter 4 for Wednesday, Dec. 9.",
+          "The current Homework page assigns Page 65."
+        ]
+      },
+      {
+        "subject": "Specials",
+        "topics": [
+          "Monday: Computer; Library",
+          "Tuesday: Music, Art, Guidance",
+          "Wednesday: Mass",
+          "Thursday: Gym",
+          "Friday: Not listed by teacher"
+        ],
+        "studyNotes": []
+      },
+      {
+        "subject": "Reading Routine",
+        "topics": [
+          "Read or be read to for 20 minutes every night, including Friday.",
+          "Record nightly reading on the monthly Reading Log."
+        ],
+        "studyNotes": [
+          "This is the standing Grade 2 homework policy."
+        ]
       }
     ],
-    "importantDates": [
+    "homework": [
       {
-        "date": "Wednesday Nov. 25",
-        "kind": "schedule",
-        "label": "12:00 Dismissal"
+        "day": "Current Homework posting",
+        "subject": "Spelling",
+        "task": "Spelling Choice Board activity",
+        "due": "Current posting"
       },
       {
-        "date": "Wednesday Nov. 25",
-        "kind": "academic",
-        "label": "Report Cards"
-      },
-      {
-        "date": "Thursday Nov. 26-Monday Nov. 30",
-        "kind": "holiday",
-        "label": "Thanksgiving Break (No School)"
-      },
-      {
-        "date": "Tuesday Dec. 1",
-        "kind": "schedule",
-        "label": "School Resumes"
-      },
-      {
-        "date": "Tuesday Dec. 1",
-        "kind": "deadline",
-        "label": "Cash raffle tickets/money due"
-      },
-      {
-        "date": "Tuesday Dec. 8",
-        "kind": "deadline",
-        "label": "Scholastic book orders due"
+        "day": "Current Homework posting",
+        "subject": "Math",
+        "task": "Page 65",
+        "due": "Current posting"
       }
     ],
     "questions": [
       {
-        "answer": "The 10 Commandments",
-        "choices": [
-          "The 10 Commandments",
-          "A map",
-          "A storybook",
-          "A list of names"
-        ],
-        "difficulty": "easy",
-        "explanation": "God gave us the 10 Commandments to follow so we can love God and others.",
+        "id": "week-2026-09-22-reading-1",
+        "subject": "Reading / ELA",
         "format": "multiple_choice",
-        "hint": "These are rules to follow.",
-        "id": "q1",
-        "prompt": "What did God give us so we can love God and others?",
-        "subject": "Religion"
-      },
-      {
-        "answer": "true",
-        "choices": [],
-        "difficulty": "easy",
-        "explanation": "The 1st Great Commandment says to love God with all your heart, soul, mind, and strength.",
-        "format": "true_false",
-        "hint": "Think about the Great Commandment.",
-        "id": "q2",
-        "prompt": "The 1st Great Commandment says you should love God with all your heart.",
-        "subject": "Religion"
-      },
-      {
-        "answer": "Commandment 2",
+        "prompt": "Which story is on the current Reading Work page?",
         "choices": [
-          "Commandment 1",
-          "Commandment 2",
-          "Commandment 3",
-          "Commandment 4"
+          "Little Flap Learns to Fly",
+          "The Very Hungry Caterpillar",
+          "Charlotte's Web"
         ],
-        "difficulty": "medium",
-        "explanation": "Commandment 2 is to say God's name with love.",
-        "format": "multiple_choice",
-        "hint": "It is one of the first three.",
-        "id": "q3",
-        "prompt": "Which commandment tells us to say God's name with love?",
-        "subject": "Religion"
+        "answer": "Little Flap Learns to Fly",
+        "hint": "Look for the story about learning to fly.",
+        "explanation": "The current Reading Work page lists “Little Flap Learns to Fly.”",
+        "difficulty": "easy"
       },
       {
-        "answer": "Moses and the Burning Bush",
+        "id": "week-2026-09-22-reading-2",
+        "subject": "Reading / ELA",
+        "format": "multiple_choice",
+        "prompt": "Which word is a current sight word?",
         "choices": [
-          "Noah's Ark",
-          "Moses and the Burning Bush",
-          "David and Goliath",
-          "The Good Samaritan"
+          "she",
+          "went",
+          "tug"
         ],
-        "difficulty": "easy",
-        "explanation": "The Religion curriculum includes the story of Moses and the Burning Bush.",
-        "format": "multiple_choice",
-        "hint": "It involves a bush that does not burn up.",
-        "id": "q4",
-        "prompt": "Which story are we studying in Religion?",
-        "subject": "Religion"
+        "answer": "she",
+        "hint": "The other two were on an older spelling list.",
+        "explanation": "“she” is on the current Reading Work sight-word list.",
+        "difficulty": "easy"
       },
       {
-        "answer": "Watching sheep",
+        "id": "week-2026-09-22-reading-3",
+        "subject": "Reading / ELA",
+        "format": "multiple_choice",
+        "prompt": "Which word is on the current vocabulary list?",
         "choices": [
-          "Planting seeds",
-          "Watching sheep",
-          "Building a house",
-          "Fishing"
+          "rescue",
+          "culture",
+          "triangle"
         ],
-        "difficulty": "easy",
-        "explanation": "The story is about a boy who watches sheep and falsely cries 'Wolf!'.",
-        "format": "multiple_choice",
-        "hint": "Think about what a shepherd boy does.",
-        "id": "q5",
-        "prompt": "In the story 'The Boy Who Cried Wolf', what is the boy doing?",
-        "subject": "Reading"
+        "answer": "rescue",
+        "hint": "It is something you do to help someone in danger.",
+        "explanation": "“rescue” is on the current Reading Work vocabulary list.",
+        "difficulty": "easy"
       },
       {
-        "answer": "re-",
+        "id": "week-2026-09-22-phonics-1",
+        "subject": "Spelling / Handwriting",
+        "format": "multiple_choice",
+        "prompt": "What phonics skill is being practiced this week?",
         "choices": [
-          "-ful",
-          "re-",
-          "soft c",
-          "ng"
+          "2-letter consonant blends",
+          "silent e only",
+          "vowel teams only"
         ],
-        "difficulty": "medium",
-        "explanation": "The prefixes studied are re-, un-, and dis-.",
-        "format": "multiple_choice",
-        "hint": "A prefix goes at the beginning of a word.",
-        "id": "q6",
-        "prompt": "Which of these is a prefix?",
-        "subject": "Reading"
+        "answer": "2-letter consonant blends",
+        "hint": "The Sept. 25 spelling test uses this skill.",
+        "explanation": "The Reading Work page lists 2-letter consonant blends, and the Sept. 25 spelling test is labeled 2-letter blends.",
+        "difficulty": "easy"
       },
       {
-        "answer": "City",
-        "choices": [
-          "Cat",
-          "Cake",
-          "City",
-          "Cup"
-        ],
-        "difficulty": "medium",
-        "explanation": "City uses the soft c sound.",
-        "format": "multiple_choice",
-        "hint": "Soft c sounds like 's'.",
-        "id": "q7",
-        "prompt": "Which word has a soft c sound?",
-        "subject": "Reading"
-      },
-      {
-        "answer": "Without",
-        "choices": [
-          "Full of",
-          "Without",
-          "Again",
-          "Before"
-        ],
-        "difficulty": "medium",
-        "explanation": "The suffix -less means without.",
-        "format": "multiple_choice",
-        "hint": "Think of the word 'homeless'.",
-        "id": "q8",
-        "prompt": "What does the suffix '-less' mean?",
-        "subject": "Reading"
-      },
-      {
-        "answer": "nail",
-        "choices": [],
-        "difficulty": "easy",
-        "explanation": "Nail is a basic spelling word for the long a sound.",
-        "format": "word_build",
-        "hint": "Starts with 'n'.",
-        "id": "q9",
-        "prompt": "Build the spelling word that means a metal fastener for wood.",
-        "subject": "Spelling"
-      },
-      {
-        "answer": "sleigh",
-        "choices": [],
-        "difficulty": "hard",
-        "explanation": "Sleigh is a spelling word for the long a sound.",
-        "format": "word_build",
-        "hint": "Uses 'eigh' for the long a sound.",
-        "id": "q10",
-        "prompt": "Build the spelling word that is a vehicle used for traveling over snow.",
-        "subject": "Spelling"
-      },
-      {
-        "answer": "steak",
-        "choices": [],
-        "difficulty": "medium",
-        "explanation": "Steak is a spelling word for the long a sound.",
-        "format": "word_build",
-        "hint": "Uses 'ea' for the long a sound.",
-        "id": "q11",
-        "prompt": "Build the spelling word that means a thick piece of meat.",
-        "subject": "Spelling"
-      },
-      {
-        "answer": "weigh",
-        "choices": [],
-        "difficulty": "medium",
-        "explanation": "Weigh is a spelling word for the long a sound.",
-        "format": "word_build",
-        "hint": "Ends in 'eigh'.",
-        "id": "q12",
-        "prompt": "Build the spelling word that means to find out how heavy something is.",
-        "subject": "Spelling"
-      },
-      {
-        "answer": "Almost",
-        "choices": [
-          "Wolf",
-          "Almost",
-          "Commandment",
-          "Bush"
-        ],
-        "difficulty": "easy",
-        "explanation": "Almost is listed as one of the sight words for this unit.",
-        "format": "multiple_choice",
-        "hint": "It is on the sight word list.",
-        "id": "q13",
-        "prompt": "Which word is a sight word?",
-        "subject": "Reading"
-      },
-      {
-        "answer": "ph",
-        "choices": [
-          "ch",
-          "sh",
-          "ph",
-          "th"
-        ],
-        "difficulty": "easy",
-        "explanation": "The digraph 'ph' is one of the phonics skills being studied.",
-        "format": "multiple_choice",
-        "hint": "Look at the first two letters.",
-        "id": "q14",
-        "prompt": "Which digraph is found in the word 'phone'?",
-        "subject": "Reading"
-      },
-      {
-        "answer": "Singing songs",
-        "choices": [
-          "Singing songs",
-          "Sleeping",
-          "Running",
-          "Eating"
-        ],
-        "difficulty": "easy",
-        "explanation": "Ways to pray include traditional prayer, talking to God, songs, Mass, Bible, and Psalms.",
-        "format": "multiple_choice",
-        "hint": "Think about how we talk to God.",
-        "id": "q15",
-        "prompt": "Which of these is a way to pray?",
-        "subject": "Religion"
-      },
-      {
-        "answer": "To seize quickly",
-        "choices": [
-          "To give away",
-          "To seize quickly",
-          "To look at",
-          "To sleep"
-        ],
-        "difficulty": "medium",
-        "explanation": "Snatch means to quickly seize in a rude or eager way.",
-        "format": "multiple_choice",
-        "hint": "It is a vocabulary word.",
-        "id": "q16",
-        "prompt": "What does the word 'snatch' mean?",
-        "subject": "Reading"
-      },
-      {
-        "answer": "true",
-        "choices": [],
-        "difficulty": "easy",
-        "explanation": "Character traits are part of the reading comprehension focus.",
-        "format": "true_false",
-        "hint": "Think about reading comprehension.",
-        "id": "q17",
-        "prompt": "A character trait is a clue about what a person in a story is like.",
-        "subject": "Reading"
-      },
-      {
-        "answer": "stay",
-        "choices": [],
-        "difficulty": "easy",
-        "explanation": "Stay is a basic spelling word for the long a sound.",
-        "format": "word_build",
-        "hint": "Ends in 'ay'.",
-        "id": "q18",
-        "prompt": "Build the spelling word that means the opposite of 'go'.",
-        "subject": "Spelling"
-      },
-      {
-        "answer": "Helpful",
-        "choices": [
-          "Helpful",
-          "Unkind",
-          "Redo",
-          "Dislike"
-        ],
-        "difficulty": "easy",
-        "explanation": "-ful is a suffix being studied.",
-        "format": "multiple_choice",
-        "hint": "Look for the ending.",
-        "id": "q19",
-        "prompt": "Which word has the suffix '-ful'?",
-        "subject": "Reading"
-      },
-      {
-        "answer": "Go to Mass",
-        "choices": [
-          "Pray",
-          "Go to Mass",
-          "Love your neighbor",
-          "Be kind"
-        ],
-        "difficulty": "medium",
-        "explanation": "Commandment 3 is to go to Mass.",
-        "format": "multiple_choice",
-        "hint": "It is about the day of rest.",
-        "id": "q20",
-        "prompt": "What is the 3rd Commandment?",
-        "subject": "Religion"
-      }
-    ],
-    "reminders": [
-      "Return everything in the HW folder",
-      "Cash raffle tickets and money are due Tuesday Dec. 1",
-      "Scholastic book orders are due Tuesday Dec. 8"
-    ],
-    "schemaVersion": 2,
-    "sourceCapturedAt": "2026-11-24T16:15:17.174Z",
-    "sourceHash": "072a802c64d27da8fc908e539f58ada965cb0656e91035ba51484b6b1bbc4f16",
-    "sourceSufficient": true,
-    "subjects": [
-      {
-        "studyNotes": [
-          "God gave us the 10 Commandments to follow so we can love God and others.",
-          "The 1st Great Commandment: You shall love the Lord your God with all your heart, with all your soul, with all your mind, and with all your strength.",
-          "Ways to pray include traditional prayer, talking to God, songs, Mass, the Bible, and Psalms.",
-          "Commandment 1: Pray and put God first.",
-          "Commandment 2: Say God's name with love.",
-          "Commandment 3: Go to Mass."
-        ],
+        "id": "week-2026-09-22-religion-1",
         "subject": "Religion",
-        "topics": [
-          "The 1st Great Commandment",
-          "Story of Moses and the Burning Bush",
-          "Commandments 1-3",
-          "Ways to pray"
-        ]
+        "format": "true_false",
+        "prompt": "Jesus died for our sins and is our Savior.",
+        "choices": [],
+        "answer": "True",
+        "hint": "This is listed under Chapter 2.",
+        "explanation": "The current Religion page says Jesus died for our sins and is our Savior.",
+        "difficulty": "easy"
       },
       {
-        "studyNotes": [
-          "Reading comprehension focuses on predictions, character traits, plot/sequence of events, and using text and picture clues.",
-          "Phonics skills include soft c, soft g, and digraphs like ch, tch, sh, ph, th, ng, and wh.",
-          "Word structure study includes prefixes re-, un-, and dis-, and suffixes -less and -ful."
+        "id": "week-2026-09-22-religion-2",
+        "subject": "Religion",
+        "format": "multiple_choice",
+        "prompt": "What are friends of Jesus called?",
+        "choices": [
+          "disciples",
+          "captions",
+          "blends"
         ],
-        "subject": "Reading",
-        "topics": [
-          "The Boy Who Cried Wolf",
-          "Wolf! Wolf!",
-          "Soft c and soft g",
-          "Digraphs (ch, tch, sh, ph, th, ng, wh)",
-          "Prefixes (re-, un-, dis-)",
-          "Suffixes (-less, -ful)",
-          "Character traits and plot"
-        ]
+        "answer": "disciples",
+        "hint": "The word begins with d.",
+        "explanation": "The Religion page says we are called to be disciples, friends of Jesus.",
+        "difficulty": "easy"
       },
       {
-        "studyNotes": [
-          "Spelling words focus on different ways to spell the long a sound, including ai, ay, ea, ei, and eigh."
+        "id": "week-2026-09-22-school-1",
+        "subject": "School Week",
+        "format": "multiple_choice",
+        "prompt": "Which special is on Thursday?",
+        "choices": [
+          "Gym",
+          "Library",
+          "Computer"
         ],
-        "subject": "Spelling",
-        "topics": [
-          "Long a vowel patterns"
-        ]
+        "answer": "Gym",
+        "hint": "Look at the specials schedule.",
+        "explanation": "Thursday's special is Gym.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "week-2026-09-22-school-2",
+        "subject": "School Week",
+        "format": "multiple_choice",
+        "prompt": "What happens on Thursday, Sept. 24?",
+        "choices": [
+          "Pretzel delivery",
+          "Picture Day",
+          "No School"
+        ],
+        "answer": "Pretzel delivery",
+        "hint": "It happens after lunch.",
+        "explanation": "Pretzel delivery is scheduled for Thursday, Sept. 24 after lunch.",
+        "difficulty": "easy"
       }
     ],
-    "summary": "This week, students are exploring the 1st Great Commandment and the story of Moses in Religion, while focusing on long 'a' vowel patterns in Spelling. In Reading, the class is studying fables like 'The Boy Who Cried Wolf' and practicing phonics including soft c, soft g, and various digraphs. Note the upcoming Thanksgiving break and early dismissal on Wednesday.",
+    "importantDates": [
+      {
+        "date": "Monday–Tuesday, Oct. 19–20",
+        "label": "Parent / Teacher conferences (K-4 Tues. 10/20)",
+        "kind": "conference"
+      },
+      {
+        "date": "Wednesday, Oct. 21",
+        "label": "Reading (Unit 1 Text Set 3)",
+        "kind": "test"
+      },
+      {
+        "date": "Wednesday, Oct. 21",
+        "label": "Religion projects due",
+        "kind": "deadline"
+      },
+      {
+        "date": "Friday, Oct. 23",
+        "label": "Spelling (long / short u) / Handwriting",
+        "kind": "test"
+      },
+      {
+        "date": "Tuesday, Oct. 27",
+        "label": "Math (place value, expanded form)",
+        "kind": "test"
+      },
+      {
+        "date": "Thursday, Oct. 29",
+        "label": "Grammar (common & proper nouns)",
+        "kind": "test"
+      },
+      {
+        "date": "Friday, Oct. 30",
+        "label": "Spelling (soft c and g) / Handwriting",
+        "kind": "test"
+      },
+      {
+        "date": "Tuesday, Nov. 3",
+        "label": "Religion Ch. 4",
+        "kind": "test"
+      },
+      {
+        "date": "Wednesday, Nov. 4",
+        "label": "Math (Ch. 2)",
+        "kind": "test"
+      },
+      {
+        "date": "Thursday, Nov. 5",
+        "label": "Pizza party",
+        "kind": "school event"
+      },
+      {
+        "date": "Friday, Nov. 6",
+        "label": "Spelling (consonant digraphs) / Handwriting",
+        "kind": "test"
+      },
+      {
+        "date": "Tuesday, Nov. 10",
+        "label": "DDD for Wounded Warriors",
+        "kind": "school event"
+      },
+      {
+        "date": "Tuesday, Nov. 10",
+        "label": "Last day to buy wounded warrior wrist bands ($5)",
+        "kind": "school event"
+      },
+      {
+        "date": "Tuesday, Nov. 10",
+        "label": "Reading",
+        "kind": "test"
+      },
+      {
+        "date": "Wednesday, Nov. 11",
+        "label": "Prayer Service at 9:00 at St. John the Baptist",
+        "kind": "school event"
+      },
+      {
+        "date": "Thursday, Nov. 12",
+        "label": "Grammar (singular & plural nouns)",
+        "kind": "test"
+      },
+      {
+        "date": "Friday, Nov. 13",
+        "label": "Spelling (3 letter blends) / Handwriting",
+        "kind": "test"
+      },
+      {
+        "date": "Tuesday, Nov. 17",
+        "label": "Religion",
+        "kind": "test"
+      },
+      {
+        "date": "Tuesday, Nov. 17",
+        "label": "Math lessons 1-5 (2 digiit with & without regrouping)",
+        "kind": "test"
+      },
+      {
+        "date": "Wednesday, Nov. 18",
+        "label": "Trimester 1 Math assessment",
+        "kind": "test"
+      },
+      {
+        "date": "Thursday, Nov. 19",
+        "label": "Trimester 1 Book Project due",
+        "kind": "deadline"
+      },
+      {
+        "date": "Thursday, Nov. 19",
+        "label": "Grammar (compound words)",
+        "kind": "test"
+      },
+      {
+        "date": "Friday, Nov. 20",
+        "label": "Spelling (long a) / Handwriting",
+        "kind": "test"
+      },
+      {
+        "date": "Friday, Nov. 20",
+        "label": "Phonics (long vowels)",
+        "kind": "test"
+      },
+      {
+        "date": "Monday, Nov. 23",
+        "label": "Start of Trimester 2",
+        "kind": "school event"
+      },
+      {
+        "date": "Tuesday, Nov. 24",
+        "label": "DDD for SPCA",
+        "kind": "school event"
+      },
+      {
+        "date": "Tuesday, Nov. 24",
+        "label": "Math (2 digit addition)",
+        "kind": "test"
+      },
+      {
+        "date": "Wednesday, Nov. 25",
+        "label": "Report Cards",
+        "kind": "school event"
+      },
+      {
+        "date": "Tuesday, Dec. 1",
+        "label": "Cash raffle tickets / money due",
+        "kind": "deadline"
+      },
+      {
+        "date": "Tuesday, Dec. 1",
+        "label": "Return signed Report Card envelopes and clear office folders",
+        "kind": "school event"
+      },
+      {
+        "date": "Friday, Dec. 4",
+        "label": "Spelling (long i) / Handwriting",
+        "kind": "test"
+      },
+      {
+        "date": "Monday, Dec. 7",
+        "label": "Pajama Day",
+        "kind": "school event"
+      },
+      {
+        "date": "Tuesday, Dec. 8",
+        "label": "Scholastic book orders due",
+        "kind": "deadline"
+      },
+      {
+        "date": "Wednesday, Dec. 9",
+        "label": "Candy Cane day",
+        "kind": "school event"
+      },
+      {
+        "date": "Wednesday, Dec. 9",
+        "label": "Phonics (hard & soft c & g)",
+        "kind": "test"
+      },
+      {
+        "date": "Wednesday, Dec. 9",
+        "label": "Math chapter 4",
+        "kind": "test"
+      },
+      {
+        "date": "Thursday, Dec. 10",
+        "label": "Ugly Sweater & Crazy Sock",
+        "kind": "school event"
+      },
+      {
+        "date": "Thursday, Dec. 10",
+        "label": "Reading",
+        "kind": "test"
+      },
+      {
+        "date": "Friday, Dec. 11",
+        "label": "Favorite Christmas / Movie character",
+        "kind": "school event"
+      },
+      {
+        "date": "Friday, Dec. 11",
+        "label": "Spelling (long o) / Handwriting",
+        "kind": "test"
+      },
+      {
+        "date": "Monday, Dec. 14",
+        "label": "Santa's workshop",
+        "kind": "school event"
+      },
+      {
+        "date": "Monday, Dec. 14",
+        "label": "Picture make up day",
+        "kind": "school event"
+      },
+      {
+        "date": "Wednesday, Dec. 16",
+        "label": "Giving Tree gifts due",
+        "kind": "deadline"
+      },
+      {
+        "date": "Friday, Dec. 18",
+        "label": "Christmas Caroling 5:30-7:00",
+        "kind": "school event"
+      },
+      {
+        "date": "Friday, Dec. 18",
+        "label": "Spelling (long e) / Handwriting",
+        "kind": "test"
+      },
+      {
+        "date": "Tuesday, Dec. 22",
+        "label": "HSA Christmas party",
+        "kind": "school event"
+      },
+      {
+        "date": "Wednesday, Dec. 23",
+        "label": "2nd grade Polar Express day",
+        "kind": "school event"
+      },
+      {
+        "date": "Friday, Dec. 25",
+        "label": "Merry Christmas",
+        "kind": "school event"
+      },
+      {
+        "date": "Friday, Jan. 1",
+        "label": "Happy 2027",
+        "kind": "school event"
+      },
+      {
+        "date": "Monday, Jan. 4",
+        "label": "School resumes",
+        "kind": "school event"
+      },
+      {
+        "date": "Thursday, Jan. 7",
+        "label": "HSA meeting",
+        "kind": "meeting"
+      },
+      {
+        "date": "Friday, Jan. 8",
+        "label": "Spelling (long u) / Handwriting",
+        "kind": "test"
+      },
+      {
+        "date": "Friday, Jan. 29",
+        "label": "Lego Club (for those who are signed up)",
+        "kind": "club"
+      },
+      {
+        "date": "Thursday, Feb. 4",
+        "label": "HSA meeting",
+        "kind": "meeting"
+      },
+      {
+        "date": "Friday, Mar. 19",
+        "label": "Lego Club (for those who are signed up)",
+        "kind": "club"
+      },
+      {
+        "date": "Thursday, Apr. 1",
+        "label": "HSA meeting",
+        "kind": "meeting"
+      },
+      {
+        "date": "Thursday, May 6",
+        "label": "HSA meeting",
+        "kind": "meeting"
+      }
+    ],
     "vocabulary": [
       {
-        "meaning": "Tales or accounts of imaginary or real people and events",
-        "subject": "Reading",
-        "term": "stories"
+        "subject": "Reading / ELA",
+        "term": "stories",
+        "meaning": "Current Reading Work vocabulary word; the teacher page does not provide a definition."
       },
       {
-        "meaning": "Highly pleasing to the senses, especially taste",
-        "subject": "Reading",
-        "term": "delicious"
+        "subject": "Reading / ELA",
+        "term": "delicious",
+        "meaning": "Current Reading Work vocabulary word; the teacher page does not provide a definition."
       },
       {
-        "meaning": "Having an affection or liking for",
-        "subject": "Reading",
-        "term": "fond"
+        "subject": "Reading / ELA",
+        "term": "fond",
+        "meaning": "Current Reading Work vocabulary word; the teacher page does not provide a definition."
       },
       {
-        "meaning": "Things to be learned or studied",
-        "subject": "Reading",
-        "term": "lessons"
+        "subject": "Reading / ELA",
+        "term": "lessons",
+        "meaning": "Current Reading Work vocabulary word; the teacher page does not provide a definition."
       },
       {
-        "meaning": "A large meal, typically a celebratory one",
-        "subject": "Reading",
-        "term": "feast"
+        "subject": "Reading / ELA",
+        "term": "feast",
+        "meaning": "Current Reading Work vocabulary word; the teacher page does not provide a definition."
       },
       {
-        "meaning": "To quickly seize in a rude or eager way",
-        "subject": "Reading",
-        "term": "snatch"
+        "subject": "Reading / ELA",
+        "term": "snatch",
+        "meaning": "Current Reading Work vocabulary word; the teacher page does not provide a definition."
       },
       {
-        "meaning": "Worthy of attention; striking",
-        "subject": "Reading",
-        "term": "remarkable"
+        "subject": "Reading / ELA",
+        "term": "remarkable",
+        "meaning": "Current Reading Work vocabulary word; the teacher page does not provide a definition."
       },
       {
-        "meaning": "To accept something as true",
-        "subject": "Reading",
-        "term": "believe"
+        "subject": "Reading / ELA",
+        "term": "believe",
+        "meaning": "Current Reading Work vocabulary word; the teacher page does not provide a definition."
       }
     ],
-    "weekLabel": "Week of November 24, 2026"
+    "gaps": [
+      "The public teacher Homework page does not show a date, so assignments are labeled as the current posting and refreshed daily."
+    ],
+    "summary": "Source-reviewed Grade 2 teacher study materials.",
+    "sourceHash": "895ad92371f1c0168325a0b4e9e74c1f5e9c5dd53408b495ba121dce22b0b64e"
   }
 }
