@@ -1,11 +1,11 @@
 {
   "source": "ABVM verified public teacher pages (repo+Pages byte parity)",
   "delivery": "verified",
-  "sourceCapturedAt": "2026-12-03T20:45:38.355Z",
+  "sourceCapturedAt": "2026-12-04T19:41:50.036Z",
   "sourceProof": {
     "source": "P00NSMASHER/abvmschoolstarworld/pages/data/study-pack.json",
     "gitHubAndPublishedPagesIdentical": true,
-    "upstreamTeacherSourceHash": "teacher-pages-80fe162bdcc752841c27",
+    "upstreamTeacherSourceHash": "teacher-pages-fef6182b9e3175d91165",
     "teacherPages": [
       "Home",
       "Homework",
@@ -18,7 +18,7 @@
   "pack": {
     "schemaVersion": 2,
     "weekLabel": "Week of November 30, 2026",
-    "sourceCapturedAt": "2026-12-03T20:45:38.355Z",
+    "sourceCapturedAt": "2026-12-04T19:41:50.036Z",
     "sourceSufficient": true,
     "subjects": [
       {
@@ -26,6 +26,7 @@
         "topics": [
           "Story: The Boy Who Cried Wolf",
           "Story: Wolf! Wolf!",
+          "Story: CInderella ad Friends",
           "Sight words: pull, wash, under, food, almost, saw, out, sky, buy. straight",
           "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)",
           "Phonics: hard & soft c & g (test Wednesday, Dec. 9)",
@@ -41,7 +42,6 @@
       {
         "subject": "Spelling / Handwriting",
         "topics": [
-          "Friday, Dec. 4 test focus: long i",
           "Friday, Dec. 11 test focus: long o",
           "Friday, Dec. 18 test focus: long e",
           "Friday, Jan. 8 test focus: long u"
@@ -86,8 +86,7 @@
           "Math chapter 4"
         ],
         "studyNotes": [
-          "The Tests page lists Math chapter 4 for Wednesday, Dec. 9.",
-          "The current Homework page assigns Page 66."
+          "The Tests page lists Math chapter 4 for Wednesday, Dec. 9."
         ]
       },
       {
@@ -112,20 +111,7 @@
         ]
       }
     ],
-    "homework": [
-      {
-        "day": "Current Homework posting",
-        "subject": "Spelling",
-        "task": "Spelling Choice Board activity",
-        "due": "Current posting"
-      },
-      {
-        "day": "Current Homework posting",
-        "subject": "Math",
-        "task": "Page 66",
-        "due": "Current posting"
-      }
-    ],
+    "homework": [],
     "questions": [
       {
         "id": "week-2026-09-22-reading-1",
@@ -582,6 +568,6 @@
       "The public teacher Homework page does not show a date, so assignments are labeled as the current posting and refreshed daily."
     ],
     "summary": "Source-reviewed Grade 2 teacher study materials.",
-    "sourceHash": "1c24484bdd6f6cb37417d12563e99b656303ba7730e7fe3e621a641d84e32f56"
+    "sourceHash": "b136fb7a20b5f2d3b1c2051d700ec23612cde4b8153f9fef762ec1a81b89725b"
   }
 }
